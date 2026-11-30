@@ -1,0 +1,13 @@
+{
+  "name": "nishman-order-copy",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --check nishman-order-copy/assets/order-copy.js && node checks/check.cjs",
+    "check:php": "node checks/php-syntax.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "php-parser": "3.7.0"
+  }
+}

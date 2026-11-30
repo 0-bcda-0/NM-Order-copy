@@ -1,0 +1,55 @@
+:is(#order_data, #woocommerce-order-items) .nmoc-line {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    vertical-align: baseline;
+}
+:is(#order_data, #woocommerce-order-items) .nmoc-value { min-width: 0; overflow-wrap: anywhere; }
+:is(#order_data, #woocommerce-order-items) .nmoc-copy {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 28px;
+    box-sizing: border-box;
+    width: 28px;
+    height: 28px;
+    margin: 0;
+    padding: 5px;
+    border: 1px solid #dce2e8;
+    border-radius: 8px;
+    background: #fff;
+    color: #64748b;
+    vertical-align: middle;
+    cursor: pointer;
+    line-height: 1;
+    box-shadow: 0 1px 2px #0f172a08;
+    transition: color 140ms ease, background 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+:is(#order_data, #woocommerce-order-items) .nmoc-copy:hover { color: #2271b1; border-color: #b4cbe0; background: #f0f6fc; box-shadow: 0 2px 5px #2271b116; }
+:is(#order_data, #woocommerce-order-items) .nmoc-copy:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+:is(#order_data, #woocommerce-order-items) .nmoc-icon { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+:is(#order_data, #woocommerce-order-items) .nmoc-icon-check { display: none; }
+:is(#order_data, #woocommerce-order-items) .nmoc-copy.is-copied { color: #008a20; border-color: #008a20; background: #edfaef; }
+:is(#order_data, #woocommerce-order-items) .nmoc-copy.is-copied .nmoc-icon-copy { display: none; }
+:is(#order_data, #woocommerce-order-items) .nmoc-copy.is-copied .nmoc-icon-check { display: block; }
+:is(#order_data, #woocommerce-order-items) .nmoc-copy.is-error { color: #b32d2e; border-color: #b32d2e; }
+:is(#order_data, #woocommerce-order-items) .nmoc-status:not(:empty) {
+    position: fixed;
+    right: 20px;
+    bottom: 24px;
+    z-index: 100100;
+    max-width: min(360px, calc(100vw - 64px));
+    padding: 10px 16px;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-left: 4px solid #2271b1;
+    border-radius: 3px;
+    box-shadow: 0 2px 8px #0002;
+    color: #1d2327;
+    font-size: 13px;
+    line-height: 1.5;
+}
+:is(#order_data, #woocommerce-order-items) .nmoc-total-copy { margin-inline-end: 10px; }
+@media (prefers-reduced-motion: reduce) { :is(#order_data, #woocommerce-order-items) .nmoc-copy { transition: none; } }
+.nmoc-fallback { position: fixed; left: -9999px; top: 0; width: 1px; height: 1px; opacity: 0; }
